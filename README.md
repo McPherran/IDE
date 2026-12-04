@@ -9,15 +9,15 @@ Copyright 2026 McPherran
 
 ### Language Features
 
-- **Function and pipeline oriented, top-down for readability**
-- **Traditional OO-classes unused (represented by operational pipeline)**
+- **Functional-OO Hybrid**
+- **Pipeline oriented, top-down for readability**
 - **Automated imports** (no #include/import syntax)
 - **Namespaces are based on directories**
 - **Memory Safety**
 - **Syntax Fosters AI/Scanning**
 - **High Performance**
 - **Power Efficiency**
-- **AMD64 ABI (C-ABI) Support**
+- **RISCV/ARM/AMD64 ABI (C-ABI) Support**
 
 ### Details
 
